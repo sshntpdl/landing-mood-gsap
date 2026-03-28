@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Clutter</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- ✅ Import map: resolves bare specifiers like "gsap" and "gsap/all" -->
+    <script type="importmap">
+    {
+      "imports": {
+        "gsap": "https://cdn.jsdelivr.net/npm/gsap@3.12.5/index.js",
+        "gsap/all": "https://cdn.jsdelivr.net/npm/gsap@3.12.5/all.js"
+      }
+    }
+    </script>
+</head>
+
+<body>
+    <section class="desk">
+        <div class="header">
+            <h1>Creative Clutter</h1>
+            <p>
+                The best ideas live somewhere between a coffee stain and a half-open folder, scattered things have a way
+                of finding others when you stop trying to organize.
+            </p>
+        </div>
+        <div class="item" id="music"><img src="img/music.png" /></div>
+        <div class="item" id="cd"><img src="img/cd.png" /></div>
+        <div class="item" id="dialog"><img src="img/dialog.png" /></div>
+        <div class="item" id="folder"><img src="img/folder.png" /></div>
+        <div class="item" id="macmini"><img src="img/macmini.png" /></div>
+        <div class="item" id="paper"><img src="img/paper.png" /></div>
+        <div class="item" id="passport"><img src="img/passport.png" /></div>
+        <div class="item" id="potrait"><img src="img/potrait.png" /></div>
+        <div class="item" id="appicon"><img src="img/appicon.png" /></div>
+        <div class="item" id="lighter"><img src="img/lighter.png" /></div>
+        <div class="item" id="cursor"><img src="img/cursor.png" /></div>
+        <div class="modes">
+            <button class="active" data-mode="chaos">
+                <ion-icon name="flash-outline"></ion-icon>
+            </button>
+            <button data-mode="cleanup">
+                <ion-icon name="grid-outline"></ion-icon>
+            </button>
+            <button data-mode="notebook">
+                <ion-icon name="book-outline"></ion-icon>
+            </button>
+        </div>
+    </section>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script type="module" src="/script.js"></script>
+</body>
+
+</html>
